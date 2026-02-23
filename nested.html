@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="number" id="myIncome">
+  <input type="text" id="myTax">
+  <button onclick="">Pay Tax</button>
+</body>
+<script>
+  // alert ('Welcome')
+  let income = 51000000
+  let incomeType = 'CIT'
+  if (income <= 800000) {
+    console.log('no tax');
+    if (incomeType == 'PIT') {
+      console.log('you will not pay any Personal Income Tax');
+    }
+  }else if (income >= 800000 && income <= 50000000) {
+      console.log('pay tax');
+      if (incomeType = 'PIT') {
+        console.log('you will pay a percentage of your income to the government');
+        
+      }
+    }else {
+      console.log('See them at the office to discuss your Company Income Tax');
+      
+    }
+</script>
+</html>
